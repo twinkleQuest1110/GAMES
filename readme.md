@@ -23,12 +23,12 @@ No lag. No loading screens. Just pure fun. 🔥
 |:-------:|:--------|:-----------|
 | 1 | ❌⭕ **Tic-Tac-Toe** | Beat your friend (or your ego) |
 | 2 | 🐍 **Snake** | Eat. Grow. Don't hit the wall! |
-| 3 | 🧠 **Memory Match** | Flip cards, find the twins |
+<!-- | 3 | 🧠 **Memory Match** | Flip cards, find the twins |
 | 4 | 🔢 **2048** | Merge tiles, chase the big number |
 | 5 | ✊✋✌️ **Rock Paper Scissors** | Out-guess the computer |
 | 6 | 🔤 **Hangman** | Save the stickman! |
 | 7 | 🎲 **Number Guessing** | Can you read the computer's mind? |
-| 8 | ❓ **Quiz Game** | Big brain time 🧠💥 |
+| 8 | ❓ **Quiz Game** | Big brain time 🧠💥 | -->
 
 ---
 
